@@ -11,7 +11,7 @@ jobs:
     steps:
       - name: wait
         uses: docker://alpine:3
-        run: sleep 30
+        run: sleep 10
   burst-2: *burst
   burst-3: *burst
   burst-4: *burst
