@@ -1,0 +1,19 @@
+apiVersion: automation.cloudbees.io/v1alpha1
+kind: workflow
+name: fc-latency-burst
+
+on:
+  workflow_dispatch:
+
+jobs:
+  burst-1: &burst
+    runs-on: [spike-dev]
+    steps:
+      - name: wait
+        uses: docker://alpine:3
+        run: sleep 30
+  burst-2: *burst
+  burst-3: *burst
+  burst-4: *burst
+  burst-5: *burst
+  burst-6: *burst
