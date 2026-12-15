@@ -16,7 +16,7 @@ jobs:
   burst-3: *burst
   burst-4: *burst
   burst-5: &burst_variant
-    runs-on: [spike-dev, no-such-pool]
+    runs-on: [spike-dev, other-pool]
     steps:
       - name: wait
         uses: docker://alpine:3
